@@ -1,9 +1,20 @@
 // Lab 7 &8: Campus Cafe page (index.html). Test after each step.
 // If you use an AI tool, describe how you used it in a comment here.
+// I used ChatGPT to help understand the assignment guidelines and understand the code requirements.
 
 // PART B: CHANGE THE PAGE
 // - Set the h1 (#pageTitle) text to a title of your choice.
+const pageTitle = document.querySelector("#pageTitle");
+pageTitle.textContent = "Campus Cafe Food and Drinks";
 // - Hide note button (#noteBtn): toggle the class d-none on #note,
+const note = document.querySelector("#note");
+const noteBtn = document.querySelector("#noteBtn");
+
+noteBtn.addEventListener("click", () => {
+    const isHidden = note.classList.toggle("d-none");
+    noteBtn.textContent = isHidden ? "Show note" : "Hide note";
+    noteBtn.setAttribute("aria-expanded", !isHidden);
+});
 //   change the button text between "Hide note" and "Show note",
 //   and update aria-expanded.
 // - Dark mode button (#themeBtn): switch data-bs-theme on <html>
