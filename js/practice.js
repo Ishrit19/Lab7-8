@@ -9,7 +9,6 @@ function show(text) {
   results.appendChild(li);
 }
 
-// Example of using it (you can delete this line):
 
 // Task 1: Variables
 const name = "Ishrit";
@@ -52,10 +51,10 @@ const menu = [
   {title: "Tea", category: "Drinks", price: 3},
   {title: "Sandwich", category: "Meals", price: 7},
   {title: "Salad", category: "Snacks", price: 6}
-]
+];
 
 for (const item of menu) {
-  show(`${item.title}, $${item.price}`);
+  show(`${item.title}: $${item.price}`);
 }
 
 // Task 5: Function with a loop (totalPrice)
